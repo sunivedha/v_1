@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chain Reaction</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 id="turnIndicator"></h2>
+
+<div id="score">
+  A: <span id="scoreA">0</span> |
+  B: <span id="scoreB">0</span>
+</div>
+
+<div id="timers">
+  Turn: <span id="turnTimer">10</span> |
+  Game: <span id="gameTimer">120</span>
+</div>
+
+<div id="controls">
+  <button id="pauseBtn">Pause</button>
+  <button id="resumeBtn" class="hidden">Resume</button>
+  <button id="restartBtnTop">Restart</button>
+</div>
+
+<div id="board"></div>
+
+<div id="winnerBanner" class="hidden">
+  <h1 id="winnerText"></h1>
+  <button id="restartBtnBanner">Restart</button>
+</div>
+
+<audio id="placeSound" src="place.wav"></audio>
+<audio id="explodeSound" src="explode.wav"></audio>
+
+<script src="scriptf.js"></script>
+</body>
+</html>
